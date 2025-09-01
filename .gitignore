@@ -1,0 +1,10 @@
+# Data files
+data/
+*.csv
+
+# Python cache
+__pycache__/
+
+# Virtual environment folders (if you use one)
+.venv/
+venv/
